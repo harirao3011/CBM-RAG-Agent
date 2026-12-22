@@ -1,0 +1,4 @@
+model_name,threshold_tau,val_tpr,val_fbr,test_roc_auc,test_precision,test_recall,test_f1,test_accuracy,test_fbr
+LogisticRegression,0.05,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0
+RandomForest,0.13,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0
+HistGradientBoosting,0.05,1.0,4e-05,1.0,1.0,1.0,1.0,1.0,0.0

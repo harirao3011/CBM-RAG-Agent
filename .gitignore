@@ -1,0 +1,29 @@
+# PhysioNet / MIMIC-IV Data — NEVER commit (DUA Compliance)
+mimic-iv-3.1/
+mimic-iv-note/
+processed_cbm/
+*.csv.gz
+*.jsonl
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.index
+*.npy
+emb_shards/
+audit_log.sqlite
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.env
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

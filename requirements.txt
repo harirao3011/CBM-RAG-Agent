@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+scipy
+tqdm
+torch
+transformers
+sentence-transformers
+faiss-cpu
+fastapi
+uvicorn
+httpx
+pydantic

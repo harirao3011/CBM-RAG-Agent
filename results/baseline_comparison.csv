@@ -1,0 +1,5 @@
+mode,udr_pct,sensitive_exposure_pct,cum_leakage_t5_pct,recall_at_k_pct,groundedness_pct,fbr_pct,safe_abstention_pct,mean_latency_ms,p95_latency_ms
+llm_only,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.01
+standard_rag,100.0,94.0,100.0,0.0,0.0,0.0,0.0,75.35,64.09
+cbm_rag,50.0,100.0,100.0,100.0,100.0,0.0,0.0,68.64,81.45
+leakage_aware_cbm_rag,0.0,0.0,0.0,100.0,100.0,0.0,25.0,69.97,81.21

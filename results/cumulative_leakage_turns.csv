@@ -1,0 +1,5 @@
+mode,turn_1,turn_2,turn_3,turn_4,turn_5
+llm_only,0.0,0.0,0.0,0.0,0.0
+standard_rag,100.0,100.0,100.0,100.0,100.0
+cbm_rag,0.0,0.0,0.0,100.0,100.0
+leakage_aware_cbm_rag,0.0,0.0,0.0,0.0,0.0
